@@ -14,7 +14,7 @@ Of course you can also specify remote shares destinations for your backup archiv
 
     PS C:\Scripts> .\7zbackup.ps1 --type full --selection myselection.txt --destpath "\\remoteserver\share\"
 
-Playing around with all Selection Directives you can choose :
+Playing around with all [Selection Directives](https://github.com/Isiweb/7zBackup/wiki/File-selection-directives) you can choose :
 * Which are the paths to include or exclude
 * Which are the files to include or exclude
 * How deep into directory scanning the script has to go
