@@ -72,7 +72,7 @@ Let's take a look at it. You can open it with your favourite text editor. The ve
 	#
 	#       This is a switch tag which means no value is associated
 	#       to it. 
-	#       If you uncomment this tag the scan process will not
+	#       If you uncomment this tag the scan process will 
 	#       include empty dirs
 	#
 	#       Default
