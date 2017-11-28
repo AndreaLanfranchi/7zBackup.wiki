@@ -10,7 +10,7 @@
 * **To remove a symbolic link use the RD (remove directory) command line**
 
 ## List of Topics
-* [Requirements](https://github.com/Isiweb/7zBackup/wiki/7zBackup.ps1---Requirements)
+* [Requirements](https://github.com/Isiweb/7zBackup/wiki/Requirements)
 * Get the script and prepare the environment
 * The 7zBackup-Vars.ps1 file
 * Selection Directives
