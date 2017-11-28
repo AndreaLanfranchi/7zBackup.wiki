@@ -1,4 +1,3 @@
-# 7zBackup.ps1 software requirements
 For this script to run properly on your system here is what you need.
 * Windows (XP / Vista / 7 / 8 / 10 / 2003 / 2008 / 2008 R2 / 2012 / 2016) with at least one drive formatted as NTFS
 * Powershell 2.0 (or better) available [here](http://support.microsoft.com/kb/968929)
