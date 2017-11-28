@@ -14,4 +14,4 @@
 * [Get the script and prepare the environment](https://github.com/Isiweb/7zBackup/wiki/Prepare-the-Environment)
 * [The 7zBackup-Vars.ps1 file](https://github.com/Isiweb/7zBackup/wiki/The-7zBackup-Vars.ps1-File)
 * [Selection Directives](https://github.com/Isiweb/7zBackup/wiki/File-selection-directives)
-* Quick Start _your first backup_
+* [Quick Start](https://github.com/Isiweb/7zBackup/wiki/Your-First-Backup-with-7zBackup.ps1) _your first backup_
