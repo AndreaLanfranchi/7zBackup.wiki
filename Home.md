@@ -12,6 +12,6 @@
 ## List of Topics
 * [Requirements](https://github.com/Isiweb/7zBackup/wiki/Requirements)
 * [Get the script and prepare the environment](https://github.com/Isiweb/7zBackup/wiki/Prepare-the-Environment)
-* The 7zBackup-Vars.ps1 file
-* Selection Directives
+* [The 7zBackup-Vars.ps1 file}(https://github.com/Isiweb/7zBackup/wiki/The-7zBackup-Vars.ps1-File)
+* [Selection Directives](https://github.com/Isiweb/7zBackup/wiki/File-selection-directives)
 * Quick Start _your first backup_
