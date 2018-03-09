@@ -9,6 +9,15 @@ SysInternals Junction Tool does not have a setup package: it gets delivered as a
 `"%programfiles%\SysInternalsSuite\"`
 or
 `"%programfiles(x86)%\SysInternalsSuite\"`
+## Usage of MKLINK for Windows Vista or better
+If you're on Windows Vista or better the script will create symbolic links using MKLINK which is embedded in the OS.
+However there are limitations about users who are allowed to create symbolic links which are enforced by group policy.
+So you have two alternative options:
+* either your run the script with "Administrator" privileges
+* or you give permission to the user running this script to create symbolic links
+If the latter you have to run gpedit.msc and navigate to Computer configuration → Windows Settings → Security Settings → Local Policies → User Rights Assignment → Create symbolic links
+Here you can set which users can create symbolic links.
+
 ## Check everyting is ok
 ### PowerShell
 Of course if you mean to run this script you must be on a Windows computer. I assume you already know which flavour of Windows you're running on and have already checked it's on the list depicted on top of this page.
