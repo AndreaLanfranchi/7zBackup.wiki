@@ -15,6 +15,7 @@ However there are limitations about users who are allowed to create symbolic lin
 So you have two alternative options:
 * either your run the script with "Administrator" privileges
 * or you give permission to the user running this script to create symbolic links
+
 If the latter you have to run gpedit.msc and navigate to Computer configuration → Windows Settings → Security Settings → Local Policies → User Rights Assignment → Create symbolic links
 Here you can set which users can create symbolic links.
 
